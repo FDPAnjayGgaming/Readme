@@ -1,6 +1,6 @@
 # Readme
 
-<h1 align="center">Hai, aku Johnthor</h1>
+<h1 align="center">Hai, aku FDPAnjayGGaming</h1>
 
 <p align="center">
   Mahasiswa Teknik Informatika yang suka ngoprek web, jaringan, dan hardware.
