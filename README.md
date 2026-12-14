@@ -60,14 +60,14 @@ Nama lengkapku Fikri Daffa Pamungkas. Aku kuliah Teknik Informatika di Universit
 ## Statistik GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=FDPAnjayGgaming&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FDPAnjayGgaming&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
 </p>
 
 ## Kontak
 
 <p>
-  <a href="https://github.com/USERNAME"><img src="https://img.shields.io/badge/GitHub-USERNAME-181717?style=flat-square&logo=github" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/LINKEDIN_ID"><img src="https://img.shields.io/badge/LinkedIn-Fikri%20Daffa-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="mailto:EMAIL_KAMU"><img src="https://img.shields.io/badge/Email-EMAIL__KAMU-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/FDPAnjayGgaming"><img src="https://img.shields.io/badge/GitHub-USERNAME-181717?style=flat-square&logo=github" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/fikri-daffa-pamungkas-a4682221b/"><img src="https://img.shields.io/badge/LinkedIn-Fikri%20Daffa-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="mailto:fikridaffa@gmail.com"><img src="https://img.shields.io/badge/Email-EMAIL__KAMU-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
